@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Novels – BookVerse</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">📚 BookVerse</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="novels.html" class="active">Novels</a></li>
+      <li><a href="documentaries.html">Documentaries</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <section class="page-hero" style="background: linear-gradient(135deg, #b5451b 0%, #1a0a00 100%)">
+    <h1>📖 Novels</h1>
+    <p>Stories that stay with you long after the last page.</p>
+  </section>
+
+  <!-- FILTER BAR -->
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterCards('all', this)">All</button>
+    <button class="filter-btn" onclick="filterCards('fiction', this)">Fiction</button>
+    <button class="filter-btn" onclick="filterCards('classic', this)">Classics</button>
+    <button class="filter-btn" onclick="filterCards('thriller', this)">Thriller</button>
+    <button class="filter-btn" onclick="filterCards('romance', this)">Romance</button>
+  </div>
+
+  <section class="section">
+    <div class="cards-grid" id="novels-grid">
+
+      <div class="card" data-cat="fiction">
+        <div class="card-img" style="background: linear-gradient(135deg,#b5451b,#e8a87c)">
+          <span class="card-badge">Fiction</span>
+          <div class="card-cover-art">📖</div>
+        </div>
+        <div class="card-body">
+          <h3>The Midnight Library</h3>
+          <p>Matt Haig's story about a library between life and death where every book represents a different life you could have lived.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"A beautiful, life-affirming story that makes you appreciate your own choices."</div>
+          <span class="card-meta">By Sarah K. · Fiction · 320 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="classic">
+        <div class="card-img" style="background: linear-gradient(135deg,#2c3e50,#4ca1af)">
+          <span class="card-badge">Classic</span>
+          <div class="card-cover-art">🏛️</div>
+        </div>
+        <div class="card-body">
+          <h3>To Kill a Mockingbird</h3>
+          <p>Harper Lee's Pulitzer Prize-winning masterpiece about racial injustice and loss of innocence in the American South.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Timeless. Every generation needs to read this."</div>
+          <span class="card-meta">By Ananya R. · Classic · 281 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="thriller">
+        <div class="card-img" style="background: linear-gradient(135deg,#1a1a2e,#e94560)">
+          <span class="card-badge">Thriller</span>
+          <div class="card-cover-art">🔪</div>
+        </div>
+        <div class="card-body">
+          <h3>Gone Girl</h3>
+          <p>Gillian Flynn's psychological thriller about the disappearance of Amy Dunne on her fifth wedding anniversary.</p>
+          <div class="stars">★★★★☆</div>
+          <div class="review-text">"Unputdownable. The twist genuinely shocked me."</div>
+          <span class="card-meta">By Meera P. · Thriller · 422 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="romance">
+        <div class="card-img" style="background: linear-gradient(135deg,#f093fb,#f5576c)">
+          <span class="card-badge">Romance</span>
+          <div class="card-cover-art">💕</div>
+        </div>
+        <div class="card-body">
+          <h3>The Notebook</h3>
+          <p>Nicholas Sparks weaves a passionate love story across decades, testing the power of devotion and memory.</p>
+          <div class="stars">★★★★☆</div>
+          <div class="review-text">"A heartfelt tearjerker — I cried twice."</div>
+          <span class="card-meta">By Pooja S. · Romance · 214 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="fiction">
+        <div class="card-img" style="background: linear-gradient(135deg,#134e5e,#71b280)">
+          <span class="card-badge">Fiction</span>
+          <div class="card-cover-art">🌿</div>
+        </div>
+        <div class="card-body">
+          <h3>The Alchemist</h3>
+          <p>Paulo Coelho's philosophical novel about following your dreams and listening to your heart on the journey of life.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Changed how I see the world. A must-read."</div>
+          <span class="card-meta">By Karan M. · Fiction · 197 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="classic">
+        <div class="card-img" style="background: linear-gradient(135deg,#373b44,#4286f4)">
+          <span class="card-badge">Classic</span>
+          <div class="card-cover-art">⚓</div>
+        </div>
+        <div class="card-body">
+          <h3>Moby-Dick</h3>
+          <p>Herman Melville's epic tale of obsession, nature, and the sea — Captain Ahab's relentless hunt for the white whale.</p>
+          <div class="stars">★★★★☆</div>
+          <div class="review-text">"Dense but deeply rewarding. A literary monument."</div>
+          <span class="card-meta">By Prof. Verma · Classic · 635 pages</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">📚 BookVerse</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="novels.html">Novels</a>
+        <a href="documentaries.html">Documentaries</a>
+        <a href="books.html">Books</a>
+      </div>
+      <p class="footer-copy">© 2025 BookVerse.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

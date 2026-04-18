@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Books – BookVerse</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">📚 BookVerse</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="novels.html">Novels</a></li>
+      <li><a href="documentaries.html">Documentaries</a></li>
+      <li><a href="books.html" class="active">Books</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <section class="page-hero" style="background: linear-gradient(135deg, #2c3e50 0%, #1a1a2e 100%)">
+    <h1>📚 Books</h1>
+    <p>Knowledge, wisdom, and ideas that transform your thinking.</p>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterCards('all', this)">All</button>
+    <button class="filter-btn" onclick="filterCards('selfhelp', this)">Self-Help</button>
+    <button class="filter-btn" onclick="filterCards('biography', this)">Biography</button>
+    <button class="filter-btn" onclick="filterCards('science', this)">Science</button>
+    <button class="filter-btn" onclick="filterCards('business', this)">Business</button>
+  </div>
+
+  <section class="section">
+    <div class="cards-grid" id="novels-grid">
+
+      <div class="card" data-cat="selfhelp">
+        <div class="card-img" style="background: linear-gradient(135deg,#2c3e50,#8e44ad)">
+          <span class="card-badge">Self-Help</span>
+          <div class="card-cover-art">⚛️</div>
+        </div>
+        <div class="card-body">
+          <h3>Atomic Habits</h3>
+          <p>James Clear explains how tiny changes compound into remarkable results — a practical framework for building better habits.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"The most actionable book I've read this decade."</div>
+          <span class="card-meta">By Priya S. · Self-Help · 320 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="biography">
+        <div class="card-img" style="background: linear-gradient(135deg,#141e30,#243b55)">
+          <span class="card-badge">Biography</span>
+          <div class="card-cover-art">🍎</div>
+        </div>
+        <div class="card-body">
+          <h3>Steve Jobs</h3>
+          <p>Walter Isaacson's definitive biography of Apple's visionary co-founder — creative genius and difficult human being.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Fascinating and complex. You'll both admire and dislike him."</div>
+          <span class="card-meta">By Vikram A. · Biography · 656 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="science">
+        <div class="card-img" style="background: linear-gradient(135deg,#005c97,#363795)">
+          <span class="card-badge">Science</span>
+          <div class="card-cover-art">🧠</div>
+        </div>
+        <div class="card-body">
+          <h3>A Brief History of Time</h3>
+          <p>Stephen Hawking makes the universe's greatest mysteries — black holes, time, the Big Bang — accessible to all.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Mind-bending yet readable. Hawking was a genius communicator."</div>
+          <span class="card-meta">By Dr. Nair · Science · 212 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="selfhelp">
+        <div class="card-img" style="background: linear-gradient(135deg,#e65c00,#f9d423)">
+          <span class="card-badge">Self-Help</span>
+          <div class="card-cover-art">💪</div>
+        </div>
+        <div class="card-body">
+          <h3>The Power of Now</h3>
+          <p>Eckhart Tolle's guide to spiritual enlightenment through present-moment awareness and releasing mental suffering.</p>
+          <div class="stars">★★★★☆</div>
+          <div class="review-text">"Life-changing if you give it patience. Dense but profound."</div>
+          <span class="card-meta">By Meena J. · Self-Help · 236 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="business">
+        <div class="card-img" style="background: linear-gradient(135deg,#1d4350,#a43931)">
+          <span class="card-badge">Business</span>
+          <div class="card-cover-art">💡</div>
+        </div>
+        <div class="card-body">
+          <h3>Zero to One</h3>
+          <p>Peter Thiel's contrarian guide to building startups that create something genuinely new, not just an improvement.</p>
+          <div class="stars">★★★★☆</div>
+          <div class="review-text">"Provocative and original. Made me rethink entrepreneurship."</div>
+          <span class="card-meta">By Arjun V. · Business · 195 pages</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="biography">
+        <div class="card-img" style="background: linear-gradient(135deg,#485563,#29323c)">
+          <span class="card-badge">Biography</span>
+          <div class="card-cover-art">✊</div>
+        </div>
+        <div class="card-body">
+          <h3>Long Walk to Freedom</h3>
+          <p>Nelson Mandela's autobiography — from rural village boy to political prisoner to South Africa's first Black president.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Humbling, inspiring, and essential. Mandela's story is humanity's story."</div>
+          <span class="card-meta">By Fatima K. · Biography · 656 pages</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">📚 BookVerse</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="novels.html">Novels</a>
+        <a href="documentaries.html">Documentaries</a>
+        <a href="books.html">Books</a>
+      </div>
+      <p class="footer-copy">© 2025 BookVerse.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

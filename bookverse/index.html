@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BookVerse – Reviews & Reads</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">📚 BookVerse</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="novels.html">Novels</a></li>
+      <li><a href="documentaries.html">Documentaries</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tag">Your Literary Universe</p>
+      <h1 class="hero-title">Discover. Read.<br/><em>Review.</em></h1>
+      <p class="hero-sub">Honest reviews of novels, documentaries, and books — curated for curious minds.</p>
+      <div class="hero-btns">
+        <a href="novels.html" class="btn-primary">Explore Reviews</a>
+        <a href="login.html" class="btn-secondary">Join Free</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="book-stack">
+        <div class="book b1"></div>
+        <div class="book b2"></div>
+        <div class="book b3"></div>
+        <div class="book b4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat-item"><span class="stat-num" data-target="240">0</span><span>Reviews</span></div>
+    <div class="stat-item"><span class="stat-num" data-target="80">0</span><span>Novels</span></div>
+    <div class="stat-item"><span class="stat-num" data-target="55">0</span><span>Documentaries</span></div>
+    <div class="stat-item"><span class="stat-num" data-target="1200">0</span><span>Readers</span></div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section featured">
+    <h2 class="section-title">Featured Reviews</h2>
+    <p class="section-sub">Hand-picked this week</p>
+    <div class="cards-grid">
+
+      <div class="card" onclick="window.location='novels.html'">
+        <div class="card-img" style="background: linear-gradient(135deg,#b5451b,#e8a87c)">
+          <span class="card-badge">Novel</span>
+          <div class="card-cover-art">📖</div>
+        </div>
+        <div class="card-body">
+          <h3>The Midnight Library</h3>
+          <p>Matt Haig's haunting tale of infinite possibilities and second chances.</p>
+          <div class="stars">★★★★★</div>
+          <span class="card-meta">By Sarah K. · 3 days ago</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="window.location='documentaries.html'">
+        <div class="card-img" style="background: linear-gradient(135deg,#1a3a4a,#2d8c8c)">
+          <span class="card-badge">Documentary</span>
+          <div class="card-cover-art">🎬</div>
+        </div>
+        <div class="card-body">
+          <h3>My Octopus Teacher</h3>
+          <p>A filmmaker's extraordinary bond with a wild octopus in South Africa.</p>
+          <div class="stars">★★★★☆</div>
+          <span class="card-meta">By Ravi M. · 1 week ago</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="window.location='books.html'">
+        <div class="card-img" style="background: linear-gradient(135deg,#2c3e50,#8e44ad)">
+          <span class="card-badge">Book</span>
+          <div class="card-cover-art">📗</div>
+        </div>
+        <div class="card-body">
+          <h3>Atomic Habits</h3>
+          <p>James Clear reveals how tiny changes create remarkable results in life.</p>
+          <div class="stars">★★★★★</div>
+          <span class="card-meta">By Priya S. · 2 weeks ago</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section categories">
+    <h2 class="section-title">Browse by Category</h2>
+    <div class="cat-grid">
+      <a href="novels.html" class="cat-card cat-novel">
+        <div class="cat-icon">📖</div>
+        <h3>Novels</h3>
+        <p>Fiction, classics, thrillers & more</p>
+      </a>
+      <a href="documentaries.html" class="cat-card cat-doc">
+        <div class="cat-icon">🎬</div>
+        <h3>Documentaries</h3>
+        <p>Nature, society, history & culture</p>
+      </a>
+      <a href="books.html" class="cat-card cat-book">
+        <div class="cat-icon">📚</div>
+        <h3>Books</h3>
+        <p>Self-help, science, biographies</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <h2>Stay in the Loop</h2>
+    <p>Get weekly review picks straight to your inbox.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address" id="nl-email"/>
+      <button onclick="subscribeNewsletter()">Subscribe</button>
+    </div>
+    <p class="nl-msg" id="nl-msg"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">📚 BookVerse</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="novels.html">Novels</a>
+        <a href="documentaries.html">Documentaries</a>
+        <a href="books.html">Books</a>
+        <a href="login.html">Login</a>
+      </div>
+      <p class="footer-copy">© 2025 BookVerse. Made with ❤️ for book lovers.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

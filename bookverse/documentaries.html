@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Documentaries – BookVerse</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">📚 BookVerse</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="novels.html">Novels</a></li>
+      <li><a href="documentaries.html" class="active">Documentaries</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <section class="page-hero" style="background: linear-gradient(135deg, #1a3a4a 0%, #0d0d0d 100%)">
+    <h1>🎬 Documentaries</h1>
+    <p>Real stories. Real people. Real impact.</p>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterCards('all', this)">All</button>
+    <button class="filter-btn" onclick="filterCards('nature', this)">Nature</button>
+    <button class="filter-btn" onclick="filterCards('society', this)">Society</button>
+    <button class="filter-btn" onclick="filterCards('history', this)">History</button>
+    <button class="filter-btn" onclick="filterCards('science', this)">Science</button>
+  </div>
+
+  <section class="section">
+    <div class="cards-grid" id="novels-grid">
+
+      <div class="card" data-cat="nature">
+        <div class="card-img" style="background: linear-gradient(135deg,#1a3a4a,#2d8c8c)">
+          <span class="card-badge">Nature</span>
+          <div class="card-cover-art">🐙</div>
+        </div>
+        <div class="card-body">
+          <h3>My Octopus Teacher</h3>
+          <p>Filmmaker Craig Foster builds a bond with a wild octopus in a South African kelp forest over one extraordinary year.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Poetic, stunning, and deeply moving. Won the Oscar for good reason."</div>
+          <span class="card-meta">By Ravi M. · Nature · 85 min · Netflix</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="society">
+        <div class="card-img" style="background: linear-gradient(135deg,#3d0c02,#c04000)">
+          <span class="card-badge">Society</span>
+          <div class="card-cover-art">⚖️</div>
+        </div>
+        <div class="card-body">
+          <h3>13th</h3>
+          <p>Ava DuVernay's searing examination of racial inequality in the U.S. criminal justice system.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Essential viewing. Eye-opening and devastating."</div>
+          <span class="card-meta">By Aisha T. · Society · 100 min · Netflix</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="nature">
+        <div class="card-img" style="background: linear-gradient(135deg,#004d40,#1de9b6)">
+          <span class="card-badge">Nature</span>
+          <div class="card-cover-art">🌍</div>
+        </div>
+        <div class="card-body">
+          <h3>Planet Earth II</h3>
+          <p>Sir David Attenborough narrates this breathtaking journey through jungles, deserts, mountains, and cities.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"The baby iguana chase alone is worth every award ever."</div>
+          <span class="card-meta">By Deepak N. · Nature · 6 episodes · BBC</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="history">
+        <div class="card-img" style="background: linear-gradient(135deg,#2c2c54,#aaa69d)">
+          <span class="card-badge">History</span>
+          <div class="card-cover-art">🏰</div>
+        </div>
+        <div class="card-body">
+          <h3>Apollo 11</h3>
+          <p>Stunning archival footage of mankind's first Moon landing, restored in extraordinary detail.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Chills from start to finish. History made real and immediate."</div>
+          <span class="card-meta">By Suresh K. · History · 93 min</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="science">
+        <div class="card-img" style="background: linear-gradient(135deg,#0f2027,#203a43,#2c5364)">
+          <span class="card-badge">Science</span>
+          <div class="card-cover-art">🔬</div>
+        </div>
+        <div class="card-body">
+          <h3>Cosmos: A Spacetime Odyssey</h3>
+          <p>Neil deGrasse Tyson guides viewers through the universe's history with stunning visuals and profound insight.</p>
+          <div class="stars">★★★★★</div>
+          <div class="review-text">"Science has never felt this magical or this vast."</div>
+          <span class="card-meta">By Neha B. · Science · 13 episodes · NatGeo</span>
+        </div>
+      </div>
+
+      <div class="card" data-cat="society">
+        <div class="card-img" style="background: linear-gradient(135deg,#373737,#e5b55b)">
+          <span class="card-badge">Society</span>
+          <div class="card-cover-art">🍕</div>
+        </div>
+        <div class="card-body">
+          <h3>The Social Dilemma</h3>
+          <p>Tech insiders reveal how social media platforms are engineered to exploit human psychology and reshape society.</p>
+          <div class="stars">★★★★☆</div>
+          <div class="review-text">"Made me put my phone down. Uncomfortable but necessary."</div>
+          <span class="card-meta">By Tanvi R. · Society · 94 min · Netflix</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">📚 BookVerse</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="novels.html">Novels</a>
+        <a href="documentaries.html">Documentaries</a>
+        <a href="books.html">Books</a>
+      </div>
+      <p class="footer-copy">© 2025 BookVerse.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
